@@ -1,4 +1,4 @@
-import Baileys from "@whiskeysockets/baileys"
+import makeWASocket, { useMultiFileAuthState, DisconnectReason } from "@whiskeysockets/baileys"
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason } = Baileys
 import qrcode from "qrcode-terminal"
 import { exec } from "child_process"
